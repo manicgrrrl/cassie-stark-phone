@@ -1,0 +1,9 @@
+{
+  "name": "Stark Phone",
+  "short_name": "Stark Phone",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ead6d3",
+  "theme_color": "#ead6d3",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}

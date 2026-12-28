@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ead6d3">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Stark Phone">
+  <title>Stark Phone</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="phone-shell">
+    <div class="status"><span id="clock">9:41</span><span>● ● ● ▰</span></div>
+    <header class="topline">
+      <div><p class="eyebrow">STARK INDUSTRIES</p><h1 id="greeting">good evening, cassie ♡</h1></div>
+      <button class="round-button" id="settingsBtn" aria-label="Settings">⚙</button>
+    </header>
+
+    <section class="widget">
+      <div class="widget-copy">
+        <p class="eyebrow">YOUR DAY</p>
+        <h2 id="dateText">a little bit of magic.</h2>
+        <p id="quoteText">make today your own.</p>
+      </div>
+      <div class="widget-mark">✦</div>
+    </section>
+
+    <section class="app-grid" id="appGrid" aria-label="Apps">
+      <button class="app" data-app="messages"><span class="app-icon pink">♡</span><span>Messages</span></button>
+      <button class="app" data-app="photos"><span class="app-icon cream">▧</span><span>Photos</span></button>
+      <button class="app" data-app="instagram"><span class="app-icon rose">◎</span><span>Instagram</span></button>
+      <button class="app" data-app="notes"><span class="app-icon brown">✎</span><span>Notes</span></button>
+      <button class="app" data-app="calendar"><span class="app-icon cream">▦</span><span>Calendar</span></button>
+      <button class="app" data-app="jarvis"><span class="app-icon blue">✧</span><span>J.A.R.V.I.S.</span></button>
+      <button class="app" data-app="stark"><span class="app-icon dark">S</span><span>Stark Industries</span></button>
+      <button class="app" data-app="settings"><span class="app-icon rose">⚙</span><span>Settings</span></button>
+    </section>
+
+    <nav class="dock">
+      <button data-app="phone"><span>☎</span><small>Phone</small></button>
+      <button data-app="music"><span>♫</span><small>Music</small></button>
+      <button data-app="browser"><span>◉</span><small>Browser</small></button>
+    </nav>
+    <p class="footer-note">a little corner of the universe, just for you ♡</p>
+  </main>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <section class="app-window" role="dialog" aria-modal="true" aria-labelledby="windowTitle">
+      <header class="window-header">
+        <button id="backBtn" class="text-button">‹ home</button>
+        <h2 id="windowTitle">App</h2>
+        <button id="closeBtn" class="text-button" aria-label="Close">✕</button>
+      </header>
+      <div id="windowContent" class="window-content"></div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
